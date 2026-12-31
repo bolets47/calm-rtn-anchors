@@ -1,0 +1,33 @@
+CALM + RTN Temporal Anchors (3-Layer Multiplayer Orbital Architecture)
+Copyright 2026 bolets47
+
+This product includes software and technical specifications developed by
+bolets47.
+
+Canonical repository:
+https://github.com/bolets47/calm-rtn-anchors
+
+Dual Licensing Notice
+---------------------
+- Reference source code (under reference/ and any code snippets marked Apache-2.0)
+  is licensed under the Apache License, Version 2.0 (see LICENSE-CODE).
+- Documentation and technical specification (README.md, SPEC.md, diagrams, and
+  prose) are licensed under the Creative Commons Attribution 4.0 International
+  License (CC BY 4.0; see LICENSE-DOCS).
+
+Mandatory Attribution Clause
+----------------------------
+In accordance with Section 4(d) of the Apache License, Version 2.0, and
+Section 3(a) of CC BY 4.0, any redistribution, fork, port, engine integration,
+or derivative work that incorporates all or a substantial portion of this
+architecture, specification, or reference implementation MUST retain this
+NOTICE file (or reproduce its attribution statements in a readable location
+such as a credits screen, documentation, or distribution NOTICE) with the
+following credit:
+
+    Based on "CALM + RTN Temporal Anchors" by bolets47
+    https://github.com/bolets47/calm-rtn-anchors
+    Code: Apache-2.0 | Docs: CC BY 4.0
+
+If you modify the specification or reference code, you must also indicate
+that changes were made, without implying endorsement by bolets47.

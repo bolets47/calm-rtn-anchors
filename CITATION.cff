@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this architecture, specification, or reference library in a game, simulation, or publication, please cite it using the metadata below."
+type: software
+title: "CALM + RTN Temporal Anchors: A 3-Layer Architecture for Persistent Multiplayer Orbital Space"
+version: "1.0.0"
+date-released: "2026-12-31"
+authors:
+  - alias: "bolets47"
+    name: "bolets47"
+    website: "https://github.com/bolets47"
+repository-code: "https://github.com/bolets47/calm-rtn-anchors"
+url: "https://github.com/bolets47/calm-rtn-anchors"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+abstract: >-
+  A decoupled 3-layer multiplayer orbital architecture reconciling personal
+  Keplerian time warp with persistent 1x shared orbital combat and operations.
+  Layer 1 retains patched-conic spheres of influence on a personal orbital
+  calendar (t_player). Layer 2 defines Synchronization Anchors where the tidal
+  gradient GM/r^3 exceeds 3.19e-9 s^-2, running strictly at 1x server time
+  (t_server) inside an orthonormal right-handed RTN frame (-R, +N, +T) whose
+  planetary axial rotation tracks the server subsolar hour angle relative to
+  the player's instantaneous sunward vector. Layer 3 enforces baryonic
+  decoherence exclusion zones and introduces tactical CALM transit mechanics,
+  inhibitor interdiction, temporal wakes, a 10-second post-arrival IR flash
+  orbital-determination window, and dual-rate multi-Anchor surveillance.
+keywords:
+  - orbital-mechanics
+  - multiplayer-architecture
+  - time-warp
+  - synchronization-anchor
+  - rtn-frame
+  - patched-conics
+  - calm-drive
+  - game-networking
+  - prior-art
